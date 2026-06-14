@@ -1,0 +1,6 @@
+{
+  "name": "Medicare Hospital Portal",
+  "description": "Patient portal and hospital website with booking, records, and live chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
